@@ -1,5 +1,61 @@
 [
  {
+  "title": "Ten inches of Thanksgiving snow in Missouri: the snowiest cities we track, and where winter storm risk runs high without much snow",
+  "seoTitle": "Snowiest U.S. Cities 2026: Average Snowfall vs. FEMA Winter Storm Risk Ratings",
+  "description": "Erie, PA averages 104 inches of snow a year, the most of the cities we track. Yet 14 cities FEMA rates Very High for winter weather average under 10 inches.",
+  "tag": "SNOW",
+  "date": "2026-11-30",
+  "ctaTitle": "Check a home before the next storm",
+  "ctaText": "Enter the address to see its census-tract winter weather, ice storm and cold wave ratings, plus flood zones, rail and road traffic nearby.",
+  "cities": [
+   "erie-pa",
+   "buffalo-ny",
+   "duluth-mn",
+   "grand-rapids-mi",
+   "south-bend-in",
+   "flint-mi",
+   "el-paso-tx",
+   "albuquerque-nm",
+   "lubbock-tx",
+   "little-rock-ar",
+   "medford-or",
+   "springfield-mo",
+   "memphis-tn"
+  ],
+  "lead": "A Thanksgiving-week storm buried parts of southeast Missouri under up to 11 inches of snow and cut power to about 10,000 households. Snowfall and winter storm risk are not the same thing, though. Using NOAA climate normals and FEMA's National Risk Index for the cities we track, here is where heavy snow is routine, where FEMA rates winter weather risk Very High with little snow, and what to check in a house.",
+  "sources": [
+   [
+    "National Weather Service Paducah: Overview of the Thanksgiving 2026 Winter Storm",
+    "https://www.weather.gov/pah/thankgiving2026snow"
+   ],
+   [
+    "FEMA National Risk Index: Winter Weather",
+    "https://hazards.fema.gov/nri/winter-weather"
+   ],
+   [
+    "FEMA National Risk Index: Understanding Scores and Ratings",
+    "https://hazards.fema.gov/nri/understanding-scores-ratings"
+   ],
+   [
+    "FEMA National Risk Index: Determining Risk",
+    "https://hazards.fema.gov/nri/determining-risk"
+   ],
+   [
+    "FEMA P-957: Snow Load Safety Guide (January 2013)",
+    "https://www.govinfo.gov/content/pkg/GOVPUB-HS5_100-PURL-gpo59955/pdf/GOVPUB-HS5_100-PURL-gpo59955.pdf"
+   ],
+   [
+    "Maine Emergency Management Agency: Removing Snow from Roofs",
+    "https://www.maine.gov/mema/hazards/natural-hazards/severe-winter-storms/roof-snow-removal"
+   ],
+   [
+    "NOAA U.S. Climate Normals 1991–2020 (annual and seasonal)",
+    "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/"
+   ]
+  ],
+  "slug": "snowiest-cities-winter-storm-risk-2026"
+ },
+ {
   "title": "Holiday traffic goes home. Highway noise stays: where the most residents live with loud roads",
   "seoTitle": "Road Noise by City 2026: Where the Most Residents Live With Loud Highway Traffic",
   "description": "In South Gate, CA, 14.3% of residents live where road noise averages 55 dB or more, the highest of 299 U.S. cities. The median city: 1.6%. What to check.",
