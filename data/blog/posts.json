@@ -1,5 +1,54 @@
 [
  {
+  "title": "San Marco's train horns: Jacksonville funds a quiet-zone study. Here is what the federal crossing records show",
+  "seoTitle": "Jacksonville Quiet Zone 2026: San Marco Train Horns, FEC Crossings and FRA Records",
+  "description": "Jacksonville is paying $90,000 to study a San Marco quiet zone. FRA records show 9 FEC crossings there with 8 train moves a day each, and no quiet zone citywide.",
+  "tag": "QUIET ZONE",
+  "date": "2026-12-02",
+  "ctaTitle": "Check the crossing nearest a home",
+  "ctaText": "Enter an address to see the nearest public crossings, their train counts, quiet-zone status and incident history, plus road traffic and flood zones.",
+  "cities": [
+   "jacksonville-fl",
+   "west-palm-beach-fl",
+   "tampa-fl",
+   "orlando-fl",
+   "miami-fl",
+   "fort-lauderdale-fl"
+  ],
+  "lead": "Jacksonville City Council has put $90,000 toward a study of a 24-hour quiet zone on the Florida East Coast Railway line through San Marco. We pulled the federal records for that stretch: nine crossings, all reporting train movements every day, and a reporting quirk that makes the line look quieter on paper than it is.",
+  "sources": [
+   [
+    "First Coast News: Jacksonville City Council considering study for potential San Marco \"24-hour quiet zone\" (Nov 2026)",
+    "https://www.yahoo.com/news/articles/jacksonville-city-council-considering-study-223933311.html"
+   ],
+   [
+    "News4JAX: Jacksonville City Council advances study of proposed San Marco train quiet zone (Nov 11, 2026)",
+    "https://www.news4jax.com/news/local/2026/11/11/jacksonville-city-council-advances-study-of-proposed-san-marco-train-quiet-zone/"
+   ],
+   [
+    "Action News Jax: San Marco residents closer to relief from train horns as $90,000 noise study is approved (Nov 16, 2026)",
+    "https://www.actionnewsjax.com/news/local/san-marco-residents-closer-relief-train-horns-90000-noise-study-is-approved/4G5NNPXV6RDNBCKURUIG4NKPYQ/"
+   ],
+   [
+    "FRA Highway-Rail Crossing Inventory (Form 71), current data, retrieved Dec 2, 2026",
+    "https://data.transportation.gov/d/m2f8-22s6"
+   ],
+   [
+    "FRA Highway-Rail Accident Reports (Form 57)",
+    "https://data.transportation.gov/d/uwah-u9bn"
+   ],
+   [
+    "FRA: U.S. DOT Crossing Inventory Form (FRA F 6180.71)",
+    "https://railroads.dot.gov/sites/fra.dot.gov/files/2021-07/FRA%20F%206180.71.pdf"
+   ],
+   [
+    "FRA: Train Horn Rule and Quiet Zones",
+    "https://railroads.dot.gov/railroad-safety/divisions/crossing-safety-and-trespass-prevention/train-horn-rulequiet-zones"
+   ]
+  ],
+  "slug": "jacksonville-san-marco-quiet-zone-study-2026"
+ },
+ {
   "title": "Ten inches of Thanksgiving snow in Missouri: the snowiest cities we track, and where winter storm risk runs high without much snow",
   "seoTitle": "Snowiest U.S. Cities 2026: Average Snowfall vs. FEMA Winter Storm Risk Ratings",
   "description": "Erie, PA averages 104 inches of snow a year, the most of the cities we track. Yet 14 cities FEMA rates Very High for winter weather average under 10 inches.",
