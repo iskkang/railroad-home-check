@@ -1,5 +1,50 @@
 [
  {
+  "title": "Harris County opposes the Union Pacific–Norfolk Southern merger. What the crossing records show for Houston homes",
+  "seoTitle": "Houston Blocked Train Crossings 2026: Union Pacific–Norfolk Southern Merger and FRA Crossing Data",
+  "description": "Harris County asked federal regulators to reject the UP–Norfolk Southern merger. FRA records list 424 Houston crossings, 347 of them run by Union Pacific.",
+  "tag": "RAIL MERGER",
+  "date": "2026-12-04",
+  "ctaTitle": "Check the crossings near a Houston home",
+  "ctaText": "Enter an address to see the nearest public crossings, their day and night train counts, quiet-zone status and incident history, plus road traffic and flood zones.",
+  "cities": [
+   "houston-tx",
+   "baytown-tx",
+   "sugar-land-tx",
+   "conroe-tx",
+   "bloomington-il",
+   "des-moines-ia",
+   "springfield-il",
+   "st-louis-mo",
+   "kansas-city-mo",
+   "chicago-il"
+  ],
+  "lead": "Harris County has filed comments with the Surface Transportation Board opposing the proposed Union Pacific–Norfolk Southern merger, citing blocked crossings among other concerns. We pulled the federal crossing records for Houston and its suburbs, and for the cities where the two railroads both run crossings today.",
+  "sources": [
+   [
+    "KPRC Click2Houston: 'We should not view this as normal': Harris County opposes railroad megamerger (Dec 1, 2026)",
+    "https://www.click2houston.com/news/local/2026/12/01/we-should-not-view-this-as-normal-harris-county-opposes-railroad-megamerger/"
+   ],
+   [
+    "Rep. Sylvia Garcia: Calls for thorough review of proposed Union Pacific–Norfolk Southern merger (Dec 19, 2025)",
+    "https://sylviagarcia.house.gov/media/press-releases/congresswoman-sylvia-garcia-calls-for-thorough-review-of-proposed-union-pacific-norfolk-southern-merger"
+   ],
+   [
+    "FRA: Blocked Crossings Fast Facts 2025",
+    "https://railroads.fra.dot.gov/sites/fra.dot.gov/files/2025-12/Blocked_Crossings_Fast_Facts_2025.pdf"
+   ],
+   [
+    "FRA Highway-Rail Crossing Inventory (Form 71), current data, retrieved Nov 2026",
+    "https://data.transportation.gov/d/m2f8-22s6"
+   ],
+   [
+    "FRA Highway-Rail Accident Reports (Form 57)",
+    "https://data.transportation.gov/d/uwah-u9bn"
+   ]
+  ],
+  "slug": "houston-rail-merger-blocked-crossings-2026"
+ },
+ {
   "title": "San Marco's train horns: Jacksonville funds a quiet-zone study. Here is what the federal crossing records show",
   "seoTitle": "Jacksonville Quiet Zone 2026: San Marco Train Horns, FEC Crossings and FRA Records",
   "description": "Jacksonville is paying $90,000 to study a San Marco quiet zone. FRA records show 9 FEC crossings there with 8 train moves a day each, and no quiet zone citywide.",
