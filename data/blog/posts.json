@@ -1,5 +1,42 @@
 [
  {
+  "title": "Jetport noise complaints jump in Portland, Maine. Where airplane noise reaches the most residents",
+  "seoTitle": "Airplane Noise by City 2026: U.S. Cities With the Most Residents in Aircraft Noise (Federal Noise Map)",
+  "description": "Portland, Maine logged 4,180 jetport noise complaints in eight months. In Wichita Falls and Miami, about half of residents live in aircraft noise of 50 dB+.",
+  "tag": "AIRPORT NOISE",
+  "date": "2026-12-09",
+  "ctaTitle": "Check the noise around a specific home",
+  "ctaText": "Enter an address to see modeled road, rail and aircraft noise, the nearest rail crossings and their train counts, plus road traffic and flood zones.",
+  "cities": [
+   "portland-me",
+   "wichita-falls-tx",
+   "miami-fl",
+   "north-charleston-sc",
+   "laredo-tx",
+   "louisville-ky",
+   "jacksonville-fl",
+   "fresno-ca",
+   "chicago-il",
+   "san-diego-ca"
+  ],
+  "lead": "Noise complaints about the Portland International Jetport in Maine have already passed last year's total by nearly 80%. We used the federal transportation noise map to see how many residents live in aircraft noise in each of the 299 cities we track, and why complaint counts and the map can tell different stories.",
+  "sources": [
+   [
+    "Portland Press Herald: What can the Portland International Jetport do about noise from planes? (Dec 3, 2026)",
+    "https://www.pressherald.com/2026/12/03/portland-jetport-noise-complaints/"
+   ],
+   [
+    "FAA: Responding to the Nation's Aviation Noise Concerns, CY 2026 Q3 report",
+    "https://www.faa.gov/noise/inquiries/noise-complaint-inquiry-policy/CY-2026-Q3-Report.pdf"
+   ],
+   [
+    "USDOT Bureau of Transportation Statistics: National Transportation Noise Map (2020 data)",
+    "https://www.bts.gov/geospatial/national-transportation-noise-map"
+   ]
+  ],
+  "slug": "airplane-noise-us-cities-portland-jetport-2026"
+ },
+ {
   "title": "Oklahoma City's SE 29th Street crossing has been closed for a month. What the rail records show",
   "seoTitle": "Oklahoma City Railroad Crossing Closure 2026: SE 29th St BNSF Crossing, Train Counts and Detours",
   "description": "A BNSF crossing at SE 29th and Shields in Oklahoma City has been closed for over a month. FRA records list 20 trains a day there, half of them at night.",
