@@ -1,5 +1,59 @@
 [
  {
+  "title": "Caldwell's quiet zone is built, but train horns will keep sounding into 2027. What the records show",
+  "seoTitle": "Caldwell Idaho Quiet Zone Delayed (Dec 2026): Train Horns, Crossings and Night Trains",
+  "description": "Caldwell, Idaho finished its 7-crossing quiet zone, but horns will sound 5-6 more months. FRA records: 17 trains a day at each crossing, 8 of them at night.",
+  "tag": "TRAIN HORNS",
+  "date": "2026-12-11",
+  "ctaTitle": "Check the crossings near a Caldwell or Nampa home",
+  "ctaText": "Enter an address to see the nearest public crossings, their day and night train counts, quiet-zone status and incident history, plus road traffic and flood zones.",
+  "cities": [
+   "caldwell-id",
+   "nampa-id",
+   "boise-city-id"
+  ],
+  "lead": "Caldwell, Idaho built the medians and crossing upgrades for a seven-crossing quiet zone this summer. On Dec. 5 the city said horns will keep sounding for several more months while the application is redone. We matched the news against the federal crossing inventory for Caldwell and its Treasure Valley neighbors.",
+  "sources": [
+   [
+    "CBS2 / Idaho News: Quiet Zone start delayed as railroad recalculates safety rating (Dec 5, 2026)",
+    "https://idahonews.com/news/local/quiet-zone-start-delayed-as-railroad-recalculates-safety-rating-horns-to-continue-for-now"
+   ],
+   [
+    "City of Caldwell: Council approves railroad quiet zone and safety upgrades (Mar 26, 2026)",
+    "https://www.cityofcaldwell.org/files/assets/city/v/1/press-releases/council-approves-railroad-quiet-zone-and-safety-upgrades.pdf"
+   ],
+   [
+    "City of Caldwell: Mayor issues veto on quiet zone (Apr 2026)",
+    "https://www.cityofcaldwell.org/Press-Releases/Mayor-Issues-Veto-on-Quiet-Zone"
+   ],
+   [
+    "KIVI Idaho News 6: Controversial railroad quiet zone project breaks ground in Caldwell (Jun 27, 2026)",
+    "https://www.kivitv.com/caldwell/controversial-railroad-quiet-zone-project-breaks-ground-in-caldwell"
+   ],
+   [
+    "FRA Highway-Rail Crossing Inventory (Form 71): Caldwell crossings coded as quiet zone, retrieved Dec 11, 2026",
+    "https://data.transportation.gov/resource/m2f8-22s6.json?cityname=CALDWELL&statename=IDAHO&whistlebancode=1"
+   ],
+   [
+    "FRA Highway-Rail Accident Reports (Form 57)",
+    "https://data.transportation.gov/d/uwah-u9bn"
+   ],
+   [
+    "FRA: Train horn rule and quiet zones",
+    "https://railroads.dot.gov/railroad-safety/divisions/crossing-safety-and-trespass-prevention/train-horn-rulequiet-zones"
+   ],
+   [
+    "49 CFR Part 222, Appendix A: Approved supplementary safety measures (Cornell LII)",
+    "https://www.law.cornell.edu/cfr/text/49/part-222/appendix-A"
+   ],
+   [
+    "USDOT Bureau of Transportation Statistics: National Transportation Noise Map (2020 data)",
+    "https://www.bts.gov/geospatial/national-transportation-noise-map"
+   ]
+  ],
+  "slug": "caldwell-idaho-quiet-zone-delay-2026"
+ },
+ {
   "title": "Jetport noise complaints jump in Portland, Maine. Where airplane noise reaches the most residents",
   "seoTitle": "Airplane Noise by City 2026: U.S. Cities With the Most Residents in Aircraft Noise (Federal Noise Map)",
   "description": "Portland, Maine logged 4,180 jetport noise complaints in eight months. In Wichita Falls and Miami, about half of residents live in aircraft noise of 50 dB+.",
