@@ -1,5 +1,59 @@
 [
  {
+  "title": "64 tornadoes in December: where FEMA rates tornado risk highest in the cities we track",
+  "seoTitle": "Tornado Risk by City 2026: FEMA Ratings for 300 U.S. Cities After the December Outbreak",
+  "description": "A Dec. 4-7 outbreak brought 64 tornadoes, from an Arkansas EF3 to a rare one near Detroit. FEMA rates tornado risk Very High in 47 of the cities we track.",
+  "tag": "TORNADO",
+  "date": "2026-12-14",
+  "ctaTitle": "Check a home's tornado rating",
+  "ctaText": "Enter the address to see its census-tract tornado, winter storm and flood ratings, plus rail and road traffic nearby.",
+  "cities": [
+   "rogers-ar",
+   "detroit-mi",
+   "dearborn-mi",
+   "birmingham-al",
+   "oklahoma-city-ok",
+   "jackson-ms",
+   "shreveport-la",
+   "chicago-il",
+   "indianapolis-in",
+   "louisville-ky",
+   "memphis-tn",
+   "milwaukee-wi",
+   "kansas-city-mo",
+   "omaha-ne",
+   "minneapolis-mn"
+  ],
+  "lead": "An early-December outbreak brought 64 confirmed tornadoes from Texas to Michigan, including an EF3 in northwest Arkansas and a rare one outside Detroit. Using FEMA's National Risk Index for the 300 cities we track, here is where tornado risk rates highest, why the rating can surprise you, and what to check in a house.",
+  "sources": [
+   [
+    "The Weather Channel: December outbreak spawned more than 60 tornadoes, including Arkansas EF3 (Dec 10, 2026)",
+    "https://weather.com/2026/12/10/storms/severe/severe-outbreak-recap-south-arkansas-ef3-tornado"
+   ],
+   [
+    "KATV: EF3 tornado tore through Siloam Springs early Sunday, injuring 36 and damaging homes (Dec 8, 2026)",
+    "https://katv.com/news/ef3-tornado-tore-through-siloam-springs-early-sunday-injuring-36-and-damaging-homes"
+   ],
+   [
+    "FOX 2 Detroit: Canton tornado landed without sirens; Michigan congresswoman wants to know why (Dec 9, 2026)",
+    "https://www.fox2detroit.com/news/canton-tornado-no-siren-alert-debbie-dingell"
+   ],
+   [
+    "FEMA National Risk Index: Tornado",
+    "https://hazards.fema.gov/nri/tornado"
+   ],
+   [
+    "FEMA National Risk Index: Determining Risk",
+    "https://hazards.fema.gov/nri/determining-risk"
+   ],
+   [
+    "FEMA: Residential Safe Rooms fact sheet",
+    "https://www.fema.gov/sites/default/files/2020-07/residential-safe-room-fact-sheet.pdf"
+   ]
+  ],
+  "slug": "december-tornado-outbreak-tornado-risk-us-cities-2026"
+ },
+ {
   "title": "Caldwell's quiet zone is built, but train horns will keep sounding into 2027. What the records show",
   "seoTitle": "Caldwell Idaho Quiet Zone Delayed (Dec 2026): Train Horns, Crossings and Night Trains",
   "description": "Caldwell, Idaho finished its 7-crossing quiet zone, but horns will sound 5-6 more months. FRA records: 17 trains a day at each crossing, 8 of them at night.",
